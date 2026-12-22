@@ -3,7 +3,7 @@ name: commerce
 description: "Plan or audit Shopify and online retail from catalog, navigation and merchandising through product pages, promotions, checkout, fulfilment and retention."
 ---
 
-# Kalsify · Commerce
+# Mindful · Commerce
 
 Use the first argument as a workflow name or infer it from the brief. For help, list the workflows and one example. If several apply, use them in dependency order and carry forward only confirmed facts. Deliver the requested artefact first. Stay within scope. If evidence is missing, label the assumption and show which decision it affects.
 
